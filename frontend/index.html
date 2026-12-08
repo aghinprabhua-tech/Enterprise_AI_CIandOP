@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enterprise AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Enterprise AI Customer Intelligence</h1>
+    <p>Knowledge Assistant · Predictions · Business Agent</p>
+</header>
+
+<main>
+    <section class="panel">
+        <h2>Knowledge Chat</h2>
+        <textarea id="question" placeholder="Ask about enterprise policies, sales or customers"></textarea>
+        <button onclick="sendChat()">Ask</button>
+        <div id="chatResult" class="result"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Business Agent</h2>
+        <textarea id="agentQuestion" placeholder="Ask the business agent to search or perform an action"></textarea>
+        <button onclick="runAgent()">Run Agent</button>
+        <div id="agentResult" class="result"></div>
+        <div id="approvalControls"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Search Documents</h2>
+        <input id="searchQuestion" placeholder="Search enterprise documents">
+        <button onclick="searchDocs()">Search</button>
+        <pre id="searchResult"></pre>
+    </section>
+
+    <section class="panel">
+        <h2>System Status</h2>
+        <button onclick="checkHealth()">Check API</button>
+        <pre id="healthResult"></pre>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+employee_id,first_name,last_name,department,job_title,region,hire_date,employment_status,manager_id,work_email
+EMP-0001,Tara,Nair,Operations,Manager,West,2025-01-23,Active,EMP-0055,employee001@technova.example
+EMP-0002,Aarav,Kapoor,Operations,Director,Central,2025-05-18,Active,EMP-0017,employee002@technova.example
+EMP-0003,Anika,Menon,Security,Team Lead,North,2020-11-22,Active,EMP-0051,employee003@technova.example
+EMP-0004,Meera,Menon,Sales,Team Lead,West,2020-09-24,Active,EMP-0075,employee004@technova.example
+EMP-0005,Rohan,Kapoor,Finance,Specialist,East,2023-06-07,Active,EMP-0072,employee005@technova.example
+EMP-0006,Tara,Das,Customer Success,Team Lead,West,2024-08-29,Active,EMP-0068,employee006@technova.example
+EMP-0007,Aarav,Gupta,Engineering,Manager,Central,2025-07-05,Active,EMP-0073,employee007@technova.example
+EMP-0008,Kabir,Kapoor,Engineering,Specialist,East,2019-07-23,Active,EMP-0075,employee008@technova.example
+EMP-0009,Meera,Iyer,Sales,Manager,East,2021-02-18,Active,EMP-0060,employee009@technova.example
+EMP-0010,Diya,Sharma,Operations,Manager,West,2020-04-13,Active,EMP-0067,employee010@technova.example
+EMP-0011,Meera,Das,Security,Specialist,Central,2023-01-15,Exited,EMP-0001,employee011@technova.example
+EMP-0012,Rohan,Sharma,People Operations,Specialist,South,2022-07-01,Active,EMP-0010,employee012@technova.example
+EMP-0013,Aarav,Singh,Customer Success,Analyst,West,2019-04-19,Active,EMP-0051,employee013@technova.example
+EMP-0014,Aarav,Nair,Security,Specialist,West,2020-01-20,Active,EMP-0096,employee014@technova.example
+EMP-0015,Rohan,Singh,Sales,Director,East,2026-07-16,Active,EMP-0045,employee015@technova.example
+EMP-0016,Meera,Nair,People Operations,Analyst,West,2025-06-16,Active,EMP-0075,employee016@technova.example
+EMP-0017,Diya,Nair,Sales,Specialist,South,2020-05-12,Active,EMP-0085,employee017@technova.example
+EMP-0018,Kabir,Kapoor,People Operations,Analyst,North,2022-05-24,Active,EMP-0047,employee018@technova.example
+EMP-0019,Aarav,Gupta,Sales,Team Lead,Central,2024-03-14,Active,EMP-0058,employee019@technova.example
+EMP-0020,Rohan,Sharma,Operations,Analyst,West,2022-10-21,Exited,EMP-0073,employee020@technova.example
+EMP-0021,Diya,Nair,Customer Success,Specialist,West,2026-07-31,Active,EMP-0013,employee021@technova.example
+EMP-0022,Aarav,Sharma,Operations,Analyst,East,2019-04-19,Active,EMP-0029,employee022@technova.example
+EMP-0023,Arjun,Das,Engineering,Team Lead,Central,2025-11-25,Active,EMP-0029,employee023@technova.example
+EMP-0024,Meera,Gupta,Engineering,Engineer,West,2023-07-29,Active,EMP-0059,employee024@technova.example
+EMP-0025,Anika,Nair,Finance,Analyst,West,2021-01-19,Active,EMP-0064,employee025@technova.example
+EMP-0026,Meera,Singh,Finance,Team Lead,North,2021-08-01,Active,EMP-0003,employee026@technova.example
+EMP-0027,Maya,Kapoor,Security,Analyst,West,2025-04-15,Active,EMP-0076,employee027@technova.example
+EMP-0028,Tara,Kapoor,Support,Director,South,2022-05-31,Active,EMP-0091,employee028@technova.example
+EMP-0029,Anika,Rao,Finance,Engineer,South,2023-06-16,Exited,EMP-0032,employee029@technova.example
+EMP-0030,Meera,Sharma,Engineering,Director,East,2023-08-10,Active,EMP-0058,employee030@technova.example
+EMP-0031,Diya,Iyer,Customer Success,Team Lead,North,2021-12-25,Active,EMP-0001,employee031@technova.example
+EMP-0032,Aarav,Iyer,Engineering,Analyst,Central,2020-04-06,Active,EMP-0075,employee032@technova.example
+EMP-0033,Tara,Kapoor,Operations,Manager,West,2019-11-12,On Leave,EMP-0023,employee033@technova.example
+EMP-0034,Meera,Menon,Engineering,Engineer,South,2020-11-26,Active,EMP-0017,employee034@technova.example
+EMP-0035,Ishaan,Rao,Engineering,Specialist,West,2026-05-14,Active,EMP-0042,employee035@technova.example
+EMP-0036,Maya,Sharma,Customer Success,Engineer,Central,2019-04-05,Active,EMP-0039,employee036@technova.example
+EMP-0037,Tara,Singh,Engineering,Director,North,2025-10-05,Active,EMP-0001,employee037@technova.example
+EMP-0038,Meera,Iyer,Customer Success,Specialist,East,2026-06-09,Active,EMP-0071,employee038@technova.example
+EMP-0039,Anika,Singh,People Operations,Director,South,2025-01-26,Active,EMP-0075,employee039@technova.example
+EMP-0040,Tara,Nair,People Operations,Team Lead,West,2024-10-23,Active,EMP-0096,employee040@technova.example
+EMP-0041,Ishaan,Gupta,Engineering,Manager,North,2024-07-09,Active,EMP-0086,employee041@technova.example
+EMP-0042,Meera,Singh,Sales,Team Lead,South,2025-12-15,Active,EMP-0007,employee042@technova.example
+EMP-0043,Anika,Patel,Customer Success,Engineer,North,2023-08-08,Active,EMP-0036,employee043@technova.example
+EMP-0044,Maya,Nair,Engineering,Engineer,West,2020-07-29,Active,EMP-0005,employee044@technova.example
+EMP-0045,Tara,Gupta,Engineering,Team Lead,South,2024-03-31,Active,EMP-0068,employee045@technova.example
+EMP-0046,Rohan,Kapoor,Security,Team Lead,Central,2020-07-18,Active,EMP-0005,employee046@technova.example
+EMP-0047,Kabir,Rao,People Operations,Specialist,Central,2022-12-08,Active,EMP-0092,employee047@technova.example
+EMP-0048,Anika,Gupta,Customer Success,Engineer,North,2021-10-23,Active,EMP-0044,employee048@technova.example
+EMP-0049,Ishaan,Gupta,Security,Team Lead,West,2021-09-06,Active,EMP-0028,employee049@technova.example
+EMP-0050,Ishaan,Das,Sales,Engineer,South,2020-11-10,Active,EMP-0037,employee050@technova.example
+EMP-0051,Kabir,Sharma,Security,Analyst,South,2019-08-20,Active,EMP-0085,employee051@technova.example
+EMP-0052,Diya,Rao,Security,Team Lead,West,2022-12-25,Active,EMP-0069,employee052@technova.example
+EMP-0053,Meera,Gupta,Security,Analyst,West,2026-06-22,Active,EMP-0088,employee053@technova.example
+EMP-0054,Tara,Menon,People Operations,Engineer,West,2025-11-04,Active,EMP-0087,employee054@technova.example
+EMP-0055,Anika,Rao,Engineering,Team Lead,East,2024-12-27,On Leave,EMP-0068,employee055@technova.example
+EMP-0056,Maya,Patel,Sales,Engineer,West,2025-07-21,Active,EMP-0046,employee056@technova.example
+EMP-0057,Diya,Rao,Sales,Manager,Central,2023-06-18,Active,EMP-0065,employee057@technova.example
+EMP-0058,Aarav,Nair,Security,Director,East,2026-03-01,Active,EMP-0062,employee058@technova.example
+EMP-0059,Rohan,Kapoor,Security,Manager,West,2020-09-10,Active,EMP-0068,employee059@technova.example
+EMP-0060,Maya,Patel,People Operations,Engineer,North,2020-12-26,On Leave,EMP-0039,employee060@technova.example
+EMP-0061,Rohan,Iyer,Customer Success,Director,West,2023-08-11,Active,EMP-0014,employee061@technova.example
+EMP-0062,Kabir,Menon,Operations,Team Lead,Central,2019-06-19,Active,EMP-0009,employee062@technova.example
+EMP-0063,Kabir,Singh,Security,Engineer,East,2020-01-11,Active,EMP-0057,employee063@technova.example
+EMP-0064,Rohan,Nair,People Operations,Director,South,2020-10-10,Active,EMP-0086,employee064@technova.example
+EMP-0065,Kabir,Nair,Engineering,Engineer,West,2022-08-17,Active,EMP-0062,employee065@technova.example
+EMP-0066,Aarav,Singh,Customer Success,Engineer,North,2023-01-23,Active,EMP-0100,employee066@technova.example
+EMP-0067,Kabir,Sharma,People Operations,Director,South,2020-09-07,Active,EMP-0047,employee067@technova.example
+EMP-0068,Diya,Kapoor,Finance,Team Lead,North,2023-03-19,Active,EMP-0050,employee068@technova.example
+EMP-0069,Ishaan,Rao,Support,Specialist,South,2026-05-08,Active,EMP-0044,employee069@technova.example
+EMP-0070,Kabir,Das,People Operations,Analyst,West,2022-12-02,Active,EMP-0078,employee070@technova.example
+EMP-0071,Arjun,Kapoor,People Operations,Specialist,South,2019-03-26,Active,EMP-0085,employee071@technova.example
+EMP-0072,Diya,Singh,Sales,Director,East,2020-09-27,Active,EMP-0062,employee072@technova.example
+EMP-0073,Aarav,Patel,Finance,Analyst,South,2021-07-08,Active,EMP-0030,employee073@technova.example
+EMP-0074,Ishaan,Singh,Sales,Analyst,West,2026-05-14,Active,EMP-0088,employee074@technova.example
+EMP-0075,Tara,Iyer,Support,Engineer,Central,2019-06-14,Active,EMP-0060,employee075@technova.example
+EMP-0076,Anika,Patel,Sales,Team Lead,East,2023-04-07,Active,EMP-0064,employee076@technova.example
+EMP-0077,Aarav,Iyer,Support,Analyst,Central,2023-11-26,Active,EMP-0025,employee077@technova.example
+EMP-0078,Maya,Patel,Sales,Director,North,2021-12-09,Active,EMP-0043,employee078@technova.example
+EMP-0079,Rohan,Menon,Customer Success,Manager,North,2019-07-23,Active,EMP-0031,employee079@technova.example
+EMP-0080,Ishaan,Patel,Operations,Manager,East,2020-02-14,Active,EMP-0095,employee080@technova.example
+EMP-0081,Tara,Patel,Support,Analyst,West,2025-03-19,Active,EMP-0074,employee081@technova.example
+EMP-0082,Anika,Iyer,Sales,Engineer,West,2020-03-19,Active,EMP-0048,employee082@technova.example
+EMP-0083,Ishaan,Das,Customer Success,Team Lead,North,2020-07-21,Active,EMP-0060,employee083@technova.example
+EMP-0084,Maya,Singh,Support,Manager,North,2021-06-14,Active,EMP-0073,employee084@technova.example
+EMP-0085,Arjun,Singh,People Operations,Team Lead,South,2020-10-13,Active,EMP-0099,employee085@technova.example
+EMP-0086,Tara,Rao,People Operations,Analyst,South,2020-12-14,On Leave,EMP-0058,employee086@technova.example
+EMP-0087,Maya,Nair,Finance,Analyst,West,2025-07-15,Active,EMP-0064,employee087@technova.example
+EMP-0088,Diya,Singh,Operations,Analyst,North,2019-12-20,Active,EMP-0095,employee088@technova.example
+EMP-0089,Rohan,Gupta,People Operations,Engineer,East,2022-11-02,Active,EMP-0065,employee089@technova.example
+EMP-0090,Tara,Das,Operations,Manager,East,2023-08-13,Active,EMP-0053,employee090@technova.example
+EMP-0091,Rohan,Sharma,Security,Specialist,West,2023-03-16,Active,EMP-0098,employee091@technova.example
+EMP-0092,Kabir,Gupta,Engineering,Analyst,West,2026-03-10,On Leave,EMP-0049,employee092@technova.example
+EMP-0093,Ishaan,Rao,Operations,Engineer,East,2023-10-15,Active,EMP-0061,employee093@technova.example
+EMP-0094,Kabir,Iyer,Operations,Manager,North,2025-06-01,Active,EMP-0050,employee094@technova.example
+EMP-0095,Arjun,Patel,Customer Success,Director,Central,2019-05-24,Active,EMP-0096,employee095@technova.example
+EMP-0096,Aarav,Menon,Sales,Manager,North,2024-06-20,Exited,EMP-0031,employee096@technova.example
+EMP-0097,Aarav,Patel,Operations,Team Lead,North,2024-10-16,Active,EMP-0080,employee097@technova.example
+EMP-0098,Kabir,Menon,Finance,Specialist,North,2025-04-28,Active,EMP-0079,employee098@technova.example
+EMP-0099,Ishaan,Menon,Security,Director,South,2024-06-11,Active,EMP-0028,employee099@technova.example
+EMP-0100,Maya,Patel,Finance,Specialist,East,2020-06-19,Active,EMP-0096,employee100@technova.example

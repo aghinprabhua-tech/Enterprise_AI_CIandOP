@@ -1,0 +1,501 @@
+customer_id,company_name,industry,region,account_manager_id,plan,annual_contract_value,signup_date,renewal_date,customer_status,health_score,monthly_active_users,consent_marketing
+CUST-00001,Indigo Industries 001,Financial Services,Central,EMP-0043,Growth,102301.04,2023-09-20,2026-09-19,Active,79,552,True
+CUST-00002,Apex Services 002,Financial Services,East,EMP-0021,Starter,111419.98,2024-07-04,2025-07-04,Active,52,997,True
+CUST-00003,Evergreen Group 003,Financial Services,North,EMP-0042,Enterprise,10543.06,2026-08-17,2028-08-16,At Risk,34,423,True
+CUST-00004,Helios Networks 004,Healthcare,North,EMP-0068,Enterprise,58170.13,2023-08-14,2024-08-13,Active,42,994,True
+CUST-00005,Indigo Group 005,Logistics,South,EMP-0039,Growth,10132.67,2024-03-01,2027-03-01,Active,79,819,True
+CUST-00006,Granite Group 006,Technology,North,EMP-0054,Growth,126816.79,2024-07-05,2025-07-05,Active,20,28,True
+CUST-00007,BluePeak Systems 007,Manufacturing,North,EMP-0051,Growth,80376.55,2026-04-18,2028-04-17,Active,63,1052,True
+CUST-00008,Cedar Services 008,Logistics,South,EMP-0069,Enterprise,72602.13,2024-10-07,2026-10-07,At Risk,28,716,True
+CUST-00009,Apex Networks 009,Retail,East,EMP-0018,Starter,7099.43,2025-08-08,2028-08-07,Active,51,565,True
+CUST-00010,Delta Industries 010,Education,West,EMP-0075,Starter,120650.69,2024-03-04,2026-03-04,Active,31,447,False
+CUST-00011,Cedar Group 011,Technology,East,EMP-0039,Enterprise,36307.77,2026-09-21,2029-09-20,Active,93,969,False
+CUST-00012,Delta Industries 012,Manufacturing,South,EMP-0042,Enterprise,17370.11,2024-01-25,2026-01-24,Active,98,1397,True
+CUST-00013,Granite Industries 013,Financial Services,North,EMP-0018,Growth,144264.39,2023-11-11,2026-11-10,Active,59,316,True
+CUST-00014,Granite Networks 014,Education,Central,EMP-0080,Starter,123641.73,2024-06-24,2027-06-24,Active,76,522,False
+CUST-00015,Granite Services 015,Financial Services,East,EMP-0051,Enterprise,15171.16,2024-12-12,2026-12-12,At Risk,16,1235,False
+CUST-00016,Cedar Networks 016,Technology,South,EMP-0040,Enterprise,143188.2,2026-09-21,2029-09-20,At Risk,41,1408,True
+CUST-00017,Evergreen Industries 017,Retail,North,EMP-0014,Starter,87939.75,2024-02-26,2027-02-25,Active,75,100,True
+CUST-00018,Helios Industries 018,Education,West,EMP-0044,Starter,92151.94,2024-01-06,2025-01-05,Active,76,338,True
+CUST-00019,Helios Labs 019,Technology,Central,EMP-0065,Starter,102769.59,2023-07-14,2026-07-13,Active,77,687,True
+CUST-00020,Helios Labs 020,Retail,East,EMP-0060,Enterprise,78041.18,2024-03-24,2026-03-24,Active,21,1268,True
+CUST-00021,Indigo Networks 021,Retail,East,EMP-0006,Growth,34117.92,2025-10-09,2027-10-09,At Risk,79,1160,True
+CUST-00022,Juniper Systems 022,Financial Services,Central,EMP-0014,Growth,111219.98,2026-09-23,2029-09-22,At Risk,95,26,True
+CUST-00023,BluePeak Group 023,Financial Services,West,EMP-0043,Enterprise,101004.73,2026-07-27,2029-07-26,Active,97,1367,True
+CUST-00024,Indigo Systems 024,Healthcare,North,EMP-0030,Starter,53707.12,2024-07-09,2027-07-09,Churned,1,936,False
+CUST-00025,Cedar Group 025,Education,South,EMP-0033,Growth,125925.51,2023-10-03,2026-10-02,At Risk,89,250,True
+CUST-00026,Granite Labs 026,Logistics,West,EMP-0006,Growth,162273.25,2025-01-02,2026-01-02,Active,31,679,False
+CUST-00027,BluePeak Group 027,Manufacturing,South,EMP-0046,Starter,116217.81,2024-10-29,2025-10-29,Active,68,1076,True
+CUST-00028,Apex Industries 028,Retail,South,EMP-0028,Enterprise,80379.56,2025-10-12,2026-10-12,Active,42,256,True
+CUST-00029,Evergreen Services 029,Manufacturing,East,EMP-0061,Enterprise,46844.9,2023-02-01,2026-01-31,Active,21,297,True
+CUST-00030,Futura Systems 030,Financial Services,Central,EMP-0025,Enterprise,94523.06,2023-11-10,2025-11-09,Active,86,1486,False
+CUST-00031,BluePeak Labs 031,Financial Services,North,EMP-0077,Enterprise,159152.97,2024-09-16,2026-09-16,Active,50,1203,True
+CUST-00032,Futura Labs 032,Technology,Central,EMP-0013,Enterprise,119022.92,2026-01-30,2028-01-30,Active,34,1301,True
+CUST-00033,Apex Group 033,Education,South,EMP-0025,Starter,57070.25,2024-10-27,2027-10-27,Active,63,327,True
+CUST-00034,Granite Networks 034,Manufacturing,West,EMP-0068,Growth,45260.08,2023-01-10,2025-01-09,At Risk,56,355,True
+CUST-00035,Cedar Labs 035,Financial Services,South,EMP-0006,Enterprise,174897.4,2026-10-30,2027-10-30,At Risk,97,56,True
+CUST-00036,Helios Services 036,Healthcare,South,EMP-0023,Enterprise,125540.46,2026-10-29,2029-10-28,At Risk,45,506,True
+CUST-00037,BluePeak Group 037,Education,South,EMP-0029,Enterprise,177713.41,2024-11-17,2025-11-17,Active,89,1340,True
+CUST-00038,Juniper Services 038,Financial Services,Central,EMP-0079,Growth,49852.57,2025-07-13,2027-07-13,Active,20,741,False
+CUST-00039,Cedar Group 039,Retail,East,EMP-0024,Enterprise,49003.34,2024-04-13,2025-04-13,Active,15,1070,True
+CUST-00040,Indigo Group 040,Logistics,West,EMP-0077,Enterprise,148103.52,2025-01-03,2028-01-03,Active,31,1460,True
+CUST-00041,Futura Services 041,Financial Services,North,EMP-0047,Starter,114176.97,2024-05-30,2027-05-30,Active,33,44,True
+CUST-00042,Evergreen Group 042,Technology,Central,EMP-0008,Growth,164552.3,2024-08-01,2026-08-01,Active,76,745,True
+CUST-00043,Helios Group 043,Technology,West,EMP-0051,Enterprise,54248.77,2024-05-14,2027-05-14,Active,20,360,True
+CUST-00044,Futura Labs 044,Retail,South,EMP-0023,Growth,162475.94,2024-02-22,2027-02-21,Active,58,670,True
+CUST-00045,Cedar Services 045,Financial Services,East,EMP-0016,Enterprise,133167.3,2024-11-30,2025-11-30,Active,28,90,True
+CUST-00046,Helios Labs 046,Healthcare,West,EMP-0031,Starter,135140.56,2024-01-04,2025-01-03,Churned,41,1086,False
+CUST-00047,Futura Labs 047,Technology,West,EMP-0024,Starter,174244.22,2023-08-28,2024-08-27,Active,98,1347,True
+CUST-00048,Futura Industries 048,Manufacturing,West,EMP-0043,Growth,38604.95,2024-10-26,2026-10-26,Active,78,1136,False
+CUST-00049,Apex Labs 049,Technology,North,EMP-0068,Enterprise,122613.09,2025-09-27,2026-09-27,Active,44,733,True
+CUST-00050,Apex Systems 050,Healthcare,North,EMP-0036,Starter,134956.08,2025-06-20,2027-06-20,Active,53,1286,True
+CUST-00051,BluePeak Labs 051,Logistics,East,EMP-0044,Starter,147032.82,2025-03-03,2026-03-03,Active,59,779,True
+CUST-00052,Apex Labs 052,Retail,North,EMP-0037,Growth,120311.32,2026-06-15,2028-06-14,Active,63,315,True
+CUST-00053,Indigo Services 053,Manufacturing,Central,EMP-0018,Starter,145460.3,2025-12-10,2028-12-09,Active,60,970,True
+CUST-00054,Apex Systems 054,Healthcare,North,EMP-0024,Growth,133882.79,2023-05-13,2024-05-12,Active,15,692,False
+CUST-00055,Cedar Labs 055,Manufacturing,East,EMP-0020,Enterprise,126563.61,2025-04-28,2027-04-28,Active,97,1042,True
+CUST-00056,Granite Networks 056,Retail,North,EMP-0039,Enterprise,83857.71,2026-07-01,2027-07-01,Active,69,17,True
+CUST-00057,Apex Services 057,Manufacturing,North,EMP-0006,Starter,173328.93,2024-03-09,2026-03-09,At Risk,64,22,False
+CUST-00058,Helios Labs 058,Healthcare,West,EMP-0031,Starter,89867.62,2025-09-13,2026-09-13,Active,57,468,True
+CUST-00059,Granite Labs 059,Manufacturing,North,EMP-0063,Growth,30011.57,2026-06-01,2029-05-31,Active,16,955,True
+CUST-00060,Futura Networks 060,Retail,South,EMP-0034,Enterprise,140867.98,2024-03-08,2025-03-08,Active,80,1384,False
+CUST-00061,Granite Services 061,Education,East,EMP-0045,Enterprise,33799.06,2025-09-06,2028-09-05,Active,64,918,False
+CUST-00062,Indigo Group 062,Healthcare,Central,EMP-0014,Enterprise,174909.28,2025-12-25,2026-12-25,Churned,4,634,True
+CUST-00063,Apex Networks 063,Education,West,EMP-0062,Growth,53026.46,2024-10-06,2026-10-06,Active,20,417,True
+CUST-00064,Cedar Systems 064,Healthcare,West,EMP-0037,Starter,70525.54,2024-03-08,2027-03-08,Active,68,430,True
+CUST-00065,Juniper Services 065,Manufacturing,North,EMP-0002,Starter,137918.85,2023-09-20,2024-09-19,Active,16,894,False
+CUST-00066,BluePeak Services 066,Financial Services,North,EMP-0065,Starter,27161.44,2024-01-01,2025-12-31,Active,46,1010,False
+CUST-00067,Indigo Group 067,Technology,North,EMP-0032,Growth,75582.3,2023-07-02,2024-07-01,Active,44,1355,True
+CUST-00068,Helios Group 068,Education,North,EMP-0050,Growth,151766.48,2023-01-21,2025-01-20,Active,35,902,True
+CUST-00069,Evergreen Group 069,Healthcare,Central,EMP-0012,Enterprise,50138.9,2023-02-16,2026-02-15,At Risk,67,1245,True
+CUST-00070,Delta Labs 070,Healthcare,North,EMP-0046,Starter,125005.86,2023-12-27,2026-12-26,Churned,7,817,True
+CUST-00071,Evergreen Group 071,Manufacturing,South,EMP-0010,Starter,83570.1,2024-12-01,2025-12-01,Active,58,721,False
+CUST-00072,Delta Systems 072,Manufacturing,East,EMP-0002,Growth,28695.43,2026-08-11,2027-08-11,Active,46,977,True
+CUST-00073,Evergreen Labs 073,Technology,North,EMP-0003,Starter,125860.53,2024-06-19,2026-06-19,Active,57,516,True
+CUST-00074,Apex Services 074,Logistics,East,EMP-0060,Starter,106688.65,2026-09-03,2028-09-02,Active,54,357,True
+CUST-00075,Futura Networks 075,Technology,West,EMP-0007,Enterprise,77120.57,2023-12-07,2026-12-06,Active,91,229,True
+CUST-00076,Juniper Networks 076,Financial Services,East,EMP-0031,Starter,7087.43,2024-12-16,2027-12-16,Active,56,414,True
+CUST-00077,Apex Labs 077,Retail,West,EMP-0014,Growth,178671.61,2026-07-05,2029-07-04,Active,95,954,True
+CUST-00078,Futura Networks 078,Education,East,EMP-0057,Starter,22398.88,2025-11-14,2027-11-14,Active,68,101,True
+CUST-00079,Indigo Networks 079,Education,South,EMP-0032,Growth,14999.06,2024-09-10,2026-09-10,At Risk,89,934,True
+CUST-00080,Juniper Networks 080,Financial Services,Central,EMP-0060,Growth,130578.96,2023-11-02,2024-11-01,Active,36,1085,False
+CUST-00081,Futura Systems 081,Logistics,East,EMP-0008,Growth,47461.74,2024-01-18,2026-01-17,Active,71,655,True
+CUST-00082,Juniper Industries 082,Manufacturing,Central,EMP-0052,Starter,25949.85,2025-12-08,2028-12-07,Active,66,1480,True
+CUST-00083,Evergreen Services 083,Financial Services,East,EMP-0006,Starter,146456.75,2025-11-09,2027-11-09,Active,17,498,True
+CUST-00084,BluePeak Group 084,Education,West,EMP-0071,Starter,110590.26,2025-03-21,2027-03-21,Active,56,135,True
+CUST-00085,Granite Systems 085,Logistics,South,EMP-0019,Starter,112527.0,2026-03-17,2028-03-16,At Risk,69,1329,True
+CUST-00086,Evergreen Networks 086,Manufacturing,North,EMP-0069,Enterprise,21034.97,2024-01-31,2025-01-30,Active,69,1299,True
+CUST-00087,Indigo Networks 087,Education,South,EMP-0044,Starter,72843.95,2025-08-01,2028-07-31,Active,15,378,True
+CUST-00088,Cedar Networks 088,Healthcare,South,EMP-0056,Starter,101864.93,2025-02-08,2027-02-08,At Risk,68,675,False
+CUST-00089,Delta Industries 089,Education,West,EMP-0041,Enterprise,89543.43,2024-11-10,2027-11-10,Active,63,245,True
+CUST-00090,Indigo Networks 090,Education,Central,EMP-0029,Enterprise,117311.39,2024-08-02,2025-08-02,Active,53,1108,True
+CUST-00091,Apex Group 091,Logistics,Central,EMP-0072,Enterprise,29273.82,2025-09-30,2026-09-30,Active,22,551,True
+CUST-00092,Juniper Systems 092,Healthcare,West,EMP-0019,Starter,171474.12,2024-11-08,2025-11-08,Active,22,267,True
+CUST-00093,Apex Systems 093,Financial Services,East,EMP-0037,Starter,126522.24,2025-08-27,2027-08-27,Active,27,931,False
+CUST-00094,Granite Labs 094,Education,East,EMP-0069,Growth,131853.2,2023-09-27,2024-09-26,Active,47,837,True
+CUST-00095,Cedar Services 095,Financial Services,South,EMP-0065,Enterprise,133872.59,2024-01-19,2026-01-18,Active,16,162,False
+CUST-00096,Granite Group 096,Education,South,EMP-0040,Growth,174456.21,2025-01-01,2026-01-01,Active,33,1252,False
+CUST-00097,Juniper Labs 097,Retail,Central,EMP-0021,Enterprise,53638.43,2023-06-17,2024-06-16,At Risk,85,1346,False
+CUST-00098,Apex Labs 098,Financial Services,West,EMP-0025,Starter,73888.35,2023-01-03,2026-01-02,Active,75,440,True
+CUST-00099,Helios Services 099,Technology,South,EMP-0028,Starter,110509.03,2023-01-15,2025-01-14,Active,30,932,True
+CUST-00100,Apex Services 100,Manufacturing,North,EMP-0080,Starter,137471.19,2024-05-07,2026-05-07,Active,22,392,True
+CUST-00101,Delta Systems 101,Logistics,North,EMP-0073,Enterprise,68748.17,2023-02-16,2026-02-15,Active,37,669,True
+CUST-00102,Juniper Networks 102,Financial Services,North,EMP-0006,Enterprise,144607.49,2025-01-16,2026-01-16,Active,27,853,True
+CUST-00103,Delta Systems 103,Healthcare,North,EMP-0027,Growth,87251.27,2023-12-27,2026-12-26,At Risk,71,93,False
+CUST-00104,Helios Labs 104,Education,West,EMP-0018,Starter,57059.11,2026-03-19,2028-03-18,Active,27,632,False
+CUST-00105,BluePeak Systems 105,Manufacturing,South,EMP-0019,Starter,85766.58,2025-07-06,2028-07-05,Active,17,958,True
+CUST-00106,Juniper Services 106,Technology,West,EMP-0031,Enterprise,75969.82,2026-07-26,2027-07-26,Churned,12,67,True
+CUST-00107,Indigo Group 107,Retail,Central,EMP-0064,Starter,65004.68,2023-04-07,2024-04-06,Active,62,387,True
+CUST-00108,Helios Networks 108,Healthcare,Central,EMP-0003,Enterprise,51792.78,2024-01-24,2027-01-23,Active,15,929,True
+CUST-00109,Indigo Group 109,Healthcare,Central,EMP-0077,Enterprise,19244.79,2026-09-14,2028-09-13,Active,96,741,True
+CUST-00110,Delta Services 110,Logistics,East,EMP-0017,Starter,76735.42,2024-02-22,2025-02-21,Active,74,203,True
+CUST-00111,Granite Industries 111,Technology,East,EMP-0052,Enterprise,60609.83,2025-12-14,2026-12-14,Active,71,653,False
+CUST-00112,Cedar Services 112,Logistics,Central,EMP-0034,Enterprise,138155.02,2025-11-09,2028-11-08,Active,58,1496,False
+CUST-00113,Apex Labs 113,Logistics,South,EMP-0043,Starter,146579.93,2024-02-17,2027-02-16,Active,94,264,True
+CUST-00114,Futura Group 114,Financial Services,East,EMP-0006,Starter,165446.77,2024-06-25,2027-06-25,Active,88,157,True
+CUST-00115,Indigo Group 115,Financial Services,West,EMP-0045,Enterprise,8552.5,2023-12-02,2026-12-01,Active,82,812,True
+CUST-00116,BluePeak Services 116,Education,North,EMP-0042,Growth,107908.54,2025-11-16,2027-11-16,Active,64,516,True
+CUST-00117,Indigo Industries 117,Financial Services,North,EMP-0013,Starter,46354.46,2023-08-31,2025-08-30,Active,50,823,True
+CUST-00118,Juniper Industries 118,Manufacturing,North,EMP-0016,Growth,104259.21,2023-12-07,2024-12-06,Churned,35,750,True
+CUST-00119,Delta Systems 119,Technology,North,EMP-0036,Growth,97538.03,2024-11-09,2026-11-09,At Risk,76,1361,True
+CUST-00120,Delta Labs 120,Healthcare,Central,EMP-0047,Growth,27105.26,2026-09-19,2028-09-18,Active,26,1094,False
+CUST-00121,Apex Industries 121,Financial Services,West,EMP-0077,Enterprise,103721.64,2024-11-10,2026-11-10,Active,66,1156,False
+CUST-00122,Futura Group 122,Manufacturing,North,EMP-0042,Growth,69457.6,2026-06-28,2028-06-27,Churned,12,1133,True
+CUST-00123,Apex Group 123,Education,West,EMP-0058,Starter,130270.41,2025-10-17,2027-10-17,Active,65,128,False
+CUST-00124,Apex Networks 124,Retail,South,EMP-0016,Enterprise,139893.03,2025-11-29,2026-11-29,Active,62,65,False
+CUST-00125,Apex Systems 125,Logistics,South,EMP-0057,Growth,40896.91,2024-05-04,2026-05-04,Active,39,66,True
+CUST-00126,Indigo Labs 126,Healthcare,South,EMP-0077,Growth,46829.85,2025-01-09,2028-01-09,Active,26,295,True
+CUST-00127,BluePeak Group 127,Healthcare,Central,EMP-0039,Enterprise,55883.85,2024-06-05,2025-06-05,At Risk,78,827,False
+CUST-00128,Granite Services 128,Manufacturing,South,EMP-0040,Starter,109346.7,2025-04-12,2027-04-12,At Risk,51,1443,True
+CUST-00129,Indigo Services 129,Education,West,EMP-0054,Enterprise,8329.15,2025-03-11,2027-03-11,Active,35,471,False
+CUST-00130,Helios Labs 130,Healthcare,Central,EMP-0063,Starter,38586.96,2026-05-21,2027-05-21,Active,65,891,False
+CUST-00131,Evergreen Group 131,Healthcare,West,EMP-0027,Enterprise,71269.08,2023-06-22,2026-06-21,Active,77,884,True
+CUST-00132,Granite Networks 132,Retail,South,EMP-0021,Starter,76504.18,2023-07-23,2024-07-22,Churned,20,405,True
+CUST-00133,Futura Networks 133,Retail,North,EMP-0044,Enterprise,7493.83,2024-02-28,2026-02-27,Active,49,141,True
+CUST-00134,Granite Systems 134,Retail,West,EMP-0031,Growth,7707.3,2026-04-17,2027-04-17,Active,48,1496,True
+CUST-00135,Cedar Networks 135,Education,East,EMP-0075,Enterprise,150631.75,2026-07-27,2027-07-27,Churned,24,1180,False
+CUST-00136,Juniper Services 136,Financial Services,North,EMP-0079,Starter,106430.04,2023-01-06,2025-01-05,Active,59,699,True
+CUST-00137,Helios Group 137,Healthcare,Central,EMP-0013,Growth,156856.68,2026-04-23,2029-04-22,Active,36,1429,True
+CUST-00138,Delta Systems 138,Technology,North,EMP-0057,Enterprise,118906.6,2024-12-27,2025-12-27,Active,21,430,True
+CUST-00139,Helios Group 139,Manufacturing,East,EMP-0061,Growth,79719.9,2025-05-23,2026-05-23,At Risk,52,1220,True
+CUST-00140,Cedar Systems 140,Education,South,EMP-0054,Starter,165650.15,2024-10-11,2027-10-11,Active,54,855,True
+CUST-00141,Helios Networks 141,Healthcare,Central,EMP-0049,Growth,41011.21,2023-03-25,2026-03-24,Active,72,634,False
+CUST-00142,Juniper Group 142,Retail,West,EMP-0062,Starter,70164.06,2023-05-28,2025-05-27,Active,56,1168,False
+CUST-00143,Cedar Group 143,Education,North,EMP-0046,Enterprise,158876.3,2026-04-12,2028-04-11,Active,30,1303,True
+CUST-00144,Apex Services 144,Financial Services,East,EMP-0014,Enterprise,174437.84,2026-04-19,2028-04-18,At Risk,64,872,True
+CUST-00145,Cedar Systems 145,Technology,East,EMP-0072,Growth,82856.51,2023-06-15,2024-06-14,Active,19,1127,False
+CUST-00146,Apex Networks 146,Education,Central,EMP-0038,Growth,59138.68,2026-05-24,2028-05-23,Churned,11,962,False
+CUST-00147,Apex Systems 147,Technology,West,EMP-0041,Starter,132312.18,2024-08-11,2027-08-11,Churned,4,298,False
+CUST-00148,Helios Labs 148,Technology,Central,EMP-0031,Growth,149483.45,2023-02-14,2026-02-13,Active,89,884,True
+CUST-00149,Futura Services 149,Education,North,EMP-0069,Growth,148628.35,2023-11-29,2025-11-28,Active,54,100,True
+CUST-00150,Cedar Industries 150,Logistics,East,EMP-0036,Starter,142232.81,2025-09-02,2027-09-02,Active,25,1182,True
+CUST-00151,Helios Group 151,Manufacturing,Central,EMP-0076,Starter,118064.34,2023-06-23,2024-06-22,Active,51,1448,True
+CUST-00152,Indigo Group 152,Retail,West,EMP-0033,Growth,160535.36,2026-06-04,2027-06-04,Active,88,455,True
+CUST-00153,BluePeak Group 153,Financial Services,Central,EMP-0024,Growth,115318.98,2026-10-19,2027-10-19,Active,55,427,True
+CUST-00154,Indigo Networks 154,Financial Services,West,EMP-0075,Starter,137859.42,2024-11-19,2026-11-19,Active,23,1277,True
+CUST-00155,Granite Systems 155,Education,West,EMP-0008,Starter,157646.4,2024-04-30,2027-04-30,Churned,10,648,True
+CUST-00156,Juniper Services 156,Retail,Central,EMP-0075,Enterprise,43992.54,2024-06-24,2026-06-24,Active,51,256,True
+CUST-00157,Granite Industries 157,Healthcare,North,EMP-0039,Starter,53466.42,2025-06-03,2028-06-02,Active,37,408,True
+CUST-00158,Granite Networks 158,Healthcare,North,EMP-0058,Starter,40937.51,2026-07-14,2029-07-13,Active,49,1007,False
+CUST-00159,Granite Services 159,Manufacturing,Central,EMP-0017,Growth,113832.45,2025-06-30,2028-06-29,Active,49,852,True
+CUST-00160,Cedar Labs 160,Retail,West,EMP-0013,Starter,176983.33,2025-06-05,2026-06-05,Active,96,562,True
+CUST-00161,Granite Group 161,Manufacturing,East,EMP-0068,Growth,116082.36,2026-04-17,2029-04-16,Active,33,649,True
+CUST-00162,Apex Services 162,Financial Services,South,EMP-0003,Growth,136043.43,2026-05-24,2027-05-24,Active,55,218,False
+CUST-00163,Juniper Group 163,Financial Services,South,EMP-0024,Enterprise,25805.86,2024-11-01,2027-11-01,Active,50,596,False
+CUST-00164,Granite Networks 164,Manufacturing,North,EMP-0068,Growth,61454.78,2026-03-15,2027-03-15,Active,20,837,True
+CUST-00165,Evergreen Systems 165,Retail,West,EMP-0025,Enterprise,64589.12,2023-03-01,2026-02-28,Active,42,530,True
+CUST-00166,Granite Services 166,Healthcare,South,EMP-0023,Growth,111706.81,2023-12-10,2024-12-09,Churned,17,237,True
+CUST-00167,BluePeak Labs 167,Manufacturing,East,EMP-0039,Growth,15633.38,2025-05-07,2027-05-07,Active,51,1158,True
+CUST-00168,Delta Industries 168,Manufacturing,West,EMP-0039,Enterprise,75565.02,2023-11-24,2024-11-23,Active,41,1116,True
+CUST-00169,Evergreen Labs 169,Logistics,Central,EMP-0034,Starter,61566.4,2023-08-16,2025-08-15,Churned,13,1107,True
+CUST-00170,Indigo Group 170,Technology,East,EMP-0075,Starter,135198.69,2024-07-16,2027-07-16,At Risk,15,1019,True
+CUST-00171,Granite Services 171,Technology,West,EMP-0050,Enterprise,33313.92,2025-07-31,2027-07-31,Active,29,535,True
+CUST-00172,BluePeak Systems 172,Financial Services,West,EMP-0070,Starter,84904.46,2024-07-31,2027-07-31,Churned,28,1479,True
+CUST-00173,Helios Group 173,Education,North,EMP-0059,Growth,170309.54,2023-04-10,2025-04-09,Active,51,1068,True
+CUST-00174,Juniper Services 174,Healthcare,South,EMP-0046,Enterprise,149173.48,2023-03-26,2026-03-25,Active,24,1209,True
+CUST-00175,Indigo Group 175,Education,West,EMP-0046,Enterprise,117151.73,2025-01-08,2026-01-08,Active,77,741,True
+CUST-00176,Futura Networks 176,Healthcare,Central,EMP-0070,Enterprise,10815.19,2023-03-09,2025-03-08,At Risk,67,871,False
+CUST-00177,Apex Services 177,Healthcare,South,EMP-0040,Growth,143375.97,2026-03-21,2029-03-20,Active,66,1226,True
+CUST-00178,Apex Industries 178,Logistics,North,EMP-0028,Enterprise,19832.45,2026-08-20,2027-08-20,Active,48,444,True
+CUST-00179,Evergreen Labs 179,Education,West,EMP-0053,Growth,61525.84,2024-03-04,2027-03-04,Active,74,474,False
+CUST-00180,Evergreen Labs 180,Manufacturing,West,EMP-0063,Growth,163391.89,2024-10-21,2025-10-21,At Risk,88,683,True
+CUST-00181,Helios Industries 181,Education,Central,EMP-0078,Enterprise,138780.75,2023-12-28,2025-12-27,Active,44,964,True
+CUST-00182,Juniper Networks 182,Education,East,EMP-0016,Growth,96487.02,2026-09-22,2029-09-21,Active,83,839,True
+CUST-00183,Granite Industries 183,Manufacturing,West,EMP-0038,Growth,143433.01,2023-01-24,2026-01-23,Active,25,1154,True
+CUST-00184,BluePeak Industries 184,Logistics,Central,EMP-0061,Enterprise,34143.5,2023-11-06,2025-11-05,Active,52,593,True
+CUST-00185,BluePeak Systems 185,Manufacturing,West,EMP-0002,Starter,58391.02,2025-07-06,2027-07-06,Churned,7,768,True
+CUST-00186,Futura Systems 186,Manufacturing,North,EMP-0058,Growth,114459.64,2024-03-17,2027-03-17,Active,47,113,True
+CUST-00187,Apex Networks 187,Financial Services,North,EMP-0005,Growth,32126.03,2026-07-14,2028-07-13,Active,60,1478,False
+CUST-00188,BluePeak Group 188,Logistics,West,EMP-0058,Growth,55662.42,2023-04-02,2024-04-01,Active,24,264,True
+CUST-00189,Delta Group 189,Technology,East,EMP-0064,Enterprise,91692.09,2023-02-17,2024-02-17,Active,16,6,True
+CUST-00190,Apex Industries 190,Financial Services,East,EMP-0062,Starter,76074.53,2026-07-29,2029-07-28,Active,47,297,True
+CUST-00191,Delta Group 191,Technology,North,EMP-0031,Enterprise,85654.84,2025-04-06,2028-04-05,At Risk,92,1095,False
+CUST-00192,Granite Networks 192,Logistics,South,EMP-0049,Enterprise,70724.95,2023-02-03,2024-02-03,Active,56,635,False
+CUST-00193,Granite Labs 193,Financial Services,East,EMP-0008,Starter,100965.97,2026-01-06,2029-01-05,Active,39,1122,False
+CUST-00194,Apex Services 194,Logistics,Central,EMP-0041,Enterprise,29757.02,2023-11-26,2025-11-25,Active,92,578,True
+CUST-00195,BluePeak Systems 195,Technology,West,EMP-0007,Enterprise,69873.62,2025-03-04,2027-03-04,Churned,44,82,False
+CUST-00196,Cedar Labs 196,Logistics,South,EMP-0078,Starter,39711.84,2024-05-27,2027-05-27,Active,94,357,False
+CUST-00197,BluePeak Group 197,Financial Services,East,EMP-0025,Enterprise,84510.67,2026-10-29,2028-10-28,Active,26,1162,False
+CUST-00198,Indigo Services 198,Education,Central,EMP-0034,Growth,103141.4,2026-09-11,2028-09-10,Active,77,1002,True
+CUST-00199,Helios Services 199,Retail,Central,EMP-0067,Growth,118845.72,2024-04-26,2025-04-26,Active,75,1213,True
+CUST-00200,BluePeak Labs 200,Retail,North,EMP-0021,Starter,35991.17,2024-08-29,2027-08-29,Active,89,1209,True
+CUST-00201,Apex Systems 201,Education,West,EMP-0038,Growth,174222.91,2026-03-11,2029-03-10,Active,91,1139,False
+CUST-00202,Indigo Industries 202,Healthcare,South,EMP-0010,Growth,133512.82,2023-12-01,2024-11-30,Active,91,385,False
+CUST-00203,Juniper Industries 203,Retail,West,EMP-0028,Starter,66065.05,2026-10-08,2027-10-08,Active,94,706,False
+CUST-00204,Granite Industries 204,Education,North,EMP-0042,Growth,167623.11,2025-08-04,2026-08-04,At Risk,79,1453,False
+CUST-00205,BluePeak Industries 205,Healthcare,North,EMP-0068,Starter,84168.02,2025-11-13,2026-11-13,Active,48,949,False
+CUST-00206,Juniper Group 206,Financial Services,West,EMP-0007,Starter,122498.51,2023-02-27,2026-02-26,Active,78,1143,True
+CUST-00207,Helios Networks 207,Education,West,EMP-0045,Growth,97559.21,2024-01-28,2025-01-27,Active,96,445,True
+CUST-00208,Apex Group 208,Financial Services,South,EMP-0064,Enterprise,153526.86,2025-05-07,2026-05-07,At Risk,89,372,True
+CUST-00209,Helios Industries 209,Education,East,EMP-0049,Enterprise,74210.73,2025-09-01,2028-08-31,Active,71,517,True
+CUST-00210,BluePeak Industries 210,Education,South,EMP-0014,Starter,146630.79,2024-12-23,2025-12-23,Active,44,607,True
+CUST-00211,Helios Group 211,Retail,East,EMP-0060,Starter,160628.86,2026-03-27,2029-03-26,Active,91,299,True
+CUST-00212,Evergreen Networks 212,Retail,Central,EMP-0019,Enterprise,168072.88,2025-10-08,2028-10-07,At Risk,40,1213,True
+CUST-00213,Delta Labs 213,Manufacturing,East,EMP-0024,Starter,152726.48,2025-05-04,2028-05-03,Active,66,341,False
+CUST-00214,BluePeak Systems 214,Education,South,EMP-0032,Growth,36044.36,2026-07-03,2028-07-02,At Risk,89,451,True
+CUST-00215,Indigo Networks 215,Technology,North,EMP-0057,Enterprise,167792.45,2024-01-12,2025-01-11,Active,95,843,False
+CUST-00216,Cedar Industries 216,Logistics,West,EMP-0035,Starter,33099.18,2023-06-07,2025-06-06,Active,26,140,False
+CUST-00217,Helios Group 217,Education,West,EMP-0075,Growth,85205.67,2026-10-05,2027-10-05,At Risk,98,189,True
+CUST-00218,BluePeak Services 218,Manufacturing,East,EMP-0077,Starter,170049.8,2023-01-22,2024-01-22,Active,51,803,True
+CUST-00219,Indigo Labs 219,Retail,West,EMP-0072,Starter,146505.99,2025-12-15,2026-12-15,Active,96,972,True
+CUST-00220,Cedar Industries 220,Healthcare,Central,EMP-0059,Enterprise,31753.6,2026-04-18,2027-04-18,Active,50,773,True
+CUST-00221,Apex Group 221,Healthcare,Central,EMP-0037,Growth,17420.44,2024-10-18,2025-10-18,Active,49,570,True
+CUST-00222,Delta Systems 222,Manufacturing,East,EMP-0061,Growth,81558.82,2023-04-02,2025-04-01,Active,43,289,False
+CUST-00223,Evergreen Services 223,Retail,West,EMP-0025,Growth,34863.59,2025-07-09,2028-07-08,Active,23,150,True
+CUST-00224,Delta Labs 224,Healthcare,West,EMP-0023,Enterprise,158436.58,2024-11-25,2027-11-25,Active,44,892,True
+CUST-00225,BluePeak Group 225,Healthcare,Central,EMP-0036,Growth,121575.42,2025-10-29,2026-10-29,Active,91,1233,False
+CUST-00226,Helios Networks 226,Manufacturing,West,EMP-0065,Enterprise,27729.32,2025-10-26,2027-10-26,Active,78,240,True
+CUST-00227,Futura Systems 227,Logistics,North,EMP-0044,Enterprise,55823.55,2025-06-10,2026-06-10,Active,84,789,False
+CUST-00228,Futura Systems 228,Manufacturing,West,EMP-0055,Enterprise,59612.7,2026-05-16,2029-05-15,Active,95,781,True
+CUST-00229,Delta Systems 229,Financial Services,Central,EMP-0013,Starter,147495.14,2023-07-21,2026-07-20,Active,30,709,True
+CUST-00230,Cedar Services 230,Technology,North,EMP-0013,Starter,137537.58,2025-11-01,2028-10-31,Churned,14,1122,True
+CUST-00231,Indigo Systems 231,Logistics,South,EMP-0045,Enterprise,129625.02,2025-10-29,2028-10-28,At Risk,25,536,True
+CUST-00232,Cedar Networks 232,Retail,West,EMP-0004,Enterprise,95613.11,2026-01-11,2028-01-11,Active,97,1274,True
+CUST-00233,Juniper Systems 233,Logistics,West,EMP-0041,Starter,160472.04,2025-06-16,2028-06-15,Active,22,160,True
+CUST-00234,Apex Systems 234,Education,South,EMP-0004,Enterprise,158227.96,2026-03-16,2029-03-15,Active,52,1483,True
+CUST-00235,Evergreen Labs 235,Manufacturing,North,EMP-0016,Enterprise,80233.26,2025-12-29,2028-12-28,At Risk,28,420,True
+CUST-00236,BluePeak Services 236,Manufacturing,North,EMP-0022,Starter,128368.14,2024-12-04,2027-12-04,Active,42,230,True
+CUST-00237,Granite Networks 237,Manufacturing,North,EMP-0074,Enterprise,80201.02,2024-04-23,2027-04-23,Active,40,497,True
+CUST-00238,Indigo Systems 238,Retail,North,EMP-0041,Enterprise,116344.74,2026-10-14,2027-10-14,Active,91,390,False
+CUST-00239,Apex Industries 239,Technology,East,EMP-0003,Enterprise,128025.55,2025-06-11,2027-06-11,At Risk,36,1417,False
+CUST-00240,Cedar Services 240,Education,West,EMP-0077,Enterprise,27551.07,2026-02-06,2027-02-06,Active,45,1284,True
+CUST-00241,Cedar Industries 241,Healthcare,East,EMP-0010,Growth,33475.04,2023-08-26,2025-08-25,Active,93,434,True
+CUST-00242,Granite Labs 242,Technology,South,EMP-0064,Starter,142016.15,2024-10-27,2026-10-27,Active,32,1257,True
+CUST-00243,Cedar Networks 243,Retail,North,EMP-0066,Growth,100949.91,2026-01-31,2027-01-31,Active,28,336,True
+CUST-00244,BluePeak Labs 244,Financial Services,West,EMP-0021,Growth,126533.14,2025-02-14,2026-02-14,Active,74,1434,True
+CUST-00245,BluePeak Systems 245,Logistics,North,EMP-0004,Starter,54656.05,2024-08-31,2026-08-31,Active,77,876,True
+CUST-00246,Apex Industries 246,Healthcare,East,EMP-0019,Growth,52473.22,2024-12-03,2025-12-03,Active,18,1147,True
+CUST-00247,BluePeak Group 247,Financial Services,South,EMP-0073,Enterprise,16764.06,2026-08-09,2028-08-08,Active,66,381,True
+CUST-00248,Juniper Industries 248,Technology,West,EMP-0069,Enterprise,119334.97,2023-10-16,2025-10-15,Active,88,427,False
+CUST-00249,Granite Group 249,Retail,Central,EMP-0006,Enterprise,113171.91,2023-11-05,2024-11-04,Churned,5,1247,True
+CUST-00250,Juniper Labs 250,Technology,Central,EMP-0022,Growth,147579.95,2026-09-01,2027-09-01,Active,76,802,False
+CUST-00251,Evergreen Networks 251,Retail,East,EMP-0027,Starter,83523.3,2023-10-13,2025-10-12,Active,56,315,True
+CUST-00252,BluePeak Group 252,Manufacturing,West,EMP-0055,Growth,74543.17,2025-04-30,2028-04-29,Churned,10,657,True
+CUST-00253,BluePeak Networks 253,Technology,East,EMP-0017,Starter,55703.35,2026-06-20,2027-06-20,Active,59,73,True
+CUST-00254,Granite Services 254,Logistics,South,EMP-0051,Growth,37116.04,2026-07-18,2027-07-18,At Risk,41,456,True
+CUST-00255,Granite Labs 255,Financial Services,West,EMP-0073,Starter,130390.69,2025-02-16,2027-02-16,Active,55,1438,False
+CUST-00256,Evergreen Industries 256,Retail,North,EMP-0036,Enterprise,133186.23,2023-04-27,2024-04-26,Active,98,1015,True
+CUST-00257,Juniper Group 257,Technology,Central,EMP-0066,Starter,7557.65,2024-01-25,2026-01-24,Active,42,883,True
+CUST-00258,Delta Labs 258,Manufacturing,South,EMP-0040,Enterprise,175295.1,2026-01-05,2029-01-04,At Risk,18,1156,True
+CUST-00259,Indigo Networks 259,Manufacturing,Central,EMP-0032,Growth,133338.38,2023-02-08,2026-02-07,Active,46,47,True
+CUST-00260,Indigo Industries 260,Financial Services,South,EMP-0045,Starter,47498.3,2023-03-28,2026-03-27,Active,32,579,True
+CUST-00261,Cedar Systems 261,Education,Central,EMP-0021,Growth,122428.88,2026-03-30,2027-03-30,Active,88,460,True
+CUST-00262,Juniper Industries 262,Education,Central,EMP-0055,Growth,76613.21,2024-03-22,2027-03-22,Active,82,967,False
+CUST-00263,Granite Systems 263,Technology,West,EMP-0052,Starter,26848.72,2024-04-05,2025-04-05,Active,65,954,False
+CUST-00264,Indigo Systems 264,Manufacturing,Central,EMP-0001,Enterprise,100495.02,2023-11-11,2024-11-10,Active,42,709,True
+CUST-00265,Juniper Industries 265,Financial Services,South,EMP-0047,Growth,138241.48,2025-02-25,2026-02-25,Active,57,339,True
+CUST-00266,Helios Services 266,Education,South,EMP-0021,Enterprise,17188.03,2023-04-05,2024-04-04,Active,20,108,True
+CUST-00267,Delta Industries 267,Financial Services,North,EMP-0066,Growth,120763.67,2026-03-28,2027-03-28,Active,17,539,False
+CUST-00268,Delta Group 268,Healthcare,West,EMP-0023,Growth,88582.66,2024-06-29,2027-06-29,Active,48,1295,True
+CUST-00269,Juniper Systems 269,Manufacturing,East,EMP-0032,Starter,74764.74,2023-02-13,2026-02-12,At Risk,69,20,True
+CUST-00270,Helios Labs 270,Retail,Central,EMP-0074,Growth,171218.37,2023-06-15,2025-06-14,Active,18,807,True
+CUST-00271,Helios Industries 271,Retail,South,EMP-0060,Starter,56597.61,2024-08-21,2025-08-21,Active,60,292,True
+CUST-00272,Juniper Labs 272,Logistics,North,EMP-0080,Starter,45520.87,2024-08-21,2026-08-21,Active,44,1154,False
+CUST-00273,Delta Labs 273,Retail,West,EMP-0008,Starter,74916.17,2024-02-03,2025-02-02,Active,58,247,True
+CUST-00274,Apex Industries 274,Technology,West,EMP-0027,Enterprise,94291.4,2025-12-21,2026-12-21,Active,80,761,True
+CUST-00275,Delta Services 275,Technology,East,EMP-0019,Growth,136214.42,2026-02-21,2027-02-21,Active,60,430,True
+CUST-00276,BluePeak Labs 276,Healthcare,East,EMP-0074,Growth,79095.51,2025-09-29,2028-09-28,At Risk,31,369,False
+CUST-00277,Futura Networks 277,Healthcare,North,EMP-0032,Growth,23940.32,2024-02-18,2026-02-17,Active,20,1208,True
+CUST-00278,Helios Networks 278,Retail,South,EMP-0037,Growth,130212.37,2026-07-31,2028-07-30,Active,93,779,True
+CUST-00279,Futura Group 279,Retail,East,EMP-0036,Growth,65015.76,2023-11-10,2024-11-09,Active,25,40,True
+CUST-00280,Indigo Group 280,Manufacturing,East,EMP-0066,Starter,114719.12,2024-07-20,2025-07-20,At Risk,74,902,True
+CUST-00281,Indigo Services 281,Logistics,South,EMP-0013,Enterprise,76928.23,2023-10-22,2026-10-21,Active,43,1355,True
+CUST-00282,Granite Services 282,Technology,Central,EMP-0011,Enterprise,58337.4,2026-06-26,2029-06-25,Active,96,1257,True
+CUST-00283,Evergreen Networks 283,Financial Services,West,EMP-0070,Growth,32489.47,2023-10-19,2025-10-18,Active,20,146,True
+CUST-00284,Cedar Labs 284,Retail,North,EMP-0078,Starter,49757.38,2023-12-07,2024-12-06,Active,71,582,True
+CUST-00285,BluePeak Labs 285,Healthcare,East,EMP-0069,Starter,32802.32,2025-02-11,2027-02-11,Active,74,1104,False
+CUST-00286,Cedar Networks 286,Technology,Central,EMP-0059,Enterprise,10090.87,2025-05-16,2027-05-16,Churned,4,734,True
+CUST-00287,Evergreen Systems 287,Financial Services,West,EMP-0065,Growth,134838.27,2025-04-01,2028-03-31,At Risk,16,75,True
+CUST-00288,Cedar Systems 288,Manufacturing,East,EMP-0073,Growth,155701.26,2024-03-23,2025-03-23,Active,48,1211,True
+CUST-00289,Evergreen Labs 289,Logistics,West,EMP-0045,Growth,139276.33,2025-09-19,2028-09-18,Active,74,200,True
+CUST-00290,BluePeak Labs 290,Education,West,EMP-0047,Starter,136616.88,2026-09-25,2028-09-24,Active,46,421,True
+CUST-00291,Indigo Industries 291,Logistics,North,EMP-0078,Starter,129793.79,2025-08-01,2028-07-31,Active,74,1322,False
+CUST-00292,Delta Networks 292,Healthcare,Central,EMP-0014,Enterprise,54103.12,2023-09-02,2025-09-01,Active,52,880,False
+CUST-00293,Apex Networks 293,Retail,North,EMP-0039,Enterprise,62745.5,2025-10-05,2027-10-05,Active,79,226,False
+CUST-00294,Apex Services 294,Retail,Central,EMP-0009,Enterprise,72558.38,2026-06-18,2028-06-17,Active,60,244,True
+CUST-00295,Cedar Group 295,Healthcare,North,EMP-0076,Growth,56775.5,2025-02-15,2027-02-15,Active,39,270,True
+CUST-00296,Futura Systems 296,Logistics,West,EMP-0059,Growth,129928.24,2025-05-05,2027-05-05,At Risk,18,787,False
+CUST-00297,BluePeak Networks 297,Manufacturing,South,EMP-0015,Enterprise,174318.44,2025-02-28,2027-02-28,At Risk,84,259,True
+CUST-00298,Delta Industries 298,Retail,West,EMP-0050,Enterprise,152511.6,2025-08-02,2028-08-01,Active,65,1070,True
+CUST-00299,Futura Industries 299,Retail,Central,EMP-0017,Starter,154176.7,2024-03-16,2027-03-16,Active,75,1331,False
+CUST-00300,Evergreen Group 300,Logistics,Central,EMP-0037,Enterprise,38681.37,2024-01-05,2026-01-04,At Risk,43,493,True
+CUST-00301,Futura Labs 301,Manufacturing,North,EMP-0048,Growth,166113.09,2023-10-02,2026-10-01,Active,32,1420,True
+CUST-00302,Granite Group 302,Logistics,South,EMP-0076,Growth,75765.84,2024-10-29,2025-10-29,Active,22,532,True
+CUST-00303,Delta Group 303,Financial Services,North,EMP-0060,Growth,30094.46,2026-01-12,2027-01-12,Active,29,179,True
+CUST-00304,Apex Networks 304,Healthcare,West,EMP-0059,Growth,43705.46,2025-01-02,2026-01-02,At Risk,52,247,True
+CUST-00305,Evergreen Networks 305,Manufacturing,West,EMP-0078,Enterprise,73575.95,2024-01-08,2027-01-07,At Risk,76,660,True
+CUST-00306,Juniper Labs 306,Education,East,EMP-0037,Starter,80639.52,2026-09-14,2028-09-13,Active,32,769,True
+CUST-00307,Helios Group 307,Healthcare,Central,EMP-0006,Growth,57850.54,2025-11-11,2028-11-10,Active,18,1304,False
+CUST-00308,Cedar Group 308,Financial Services,North,EMP-0079,Starter,135759.18,2024-09-24,2025-09-24,Active,52,315,True
+CUST-00309,Delta Networks 309,Education,East,EMP-0039,Growth,36849.54,2023-01-15,2026-01-14,Churned,43,314,True
+CUST-00310,Apex Industries 310,Logistics,South,EMP-0080,Starter,134864.82,2024-07-11,2027-07-11,Active,54,1206,True
+CUST-00311,Granite Industries 311,Technology,North,EMP-0021,Enterprise,45900.43,2024-03-06,2026-03-06,Active,82,1450,True
+CUST-00312,Juniper Labs 312,Healthcare,East,EMP-0063,Starter,12969.34,2024-01-13,2025-01-12,Active,87,1455,True
+CUST-00313,Delta Labs 313,Education,South,EMP-0050,Starter,24352.48,2024-08-15,2027-08-15,At Risk,77,965,True
+CUST-00314,BluePeak Labs 314,Logistics,West,EMP-0038,Growth,58738.65,2026-01-17,2027-01-17,At Risk,43,1038,True
+CUST-00315,Apex Industries 315,Logistics,West,EMP-0030,Growth,21472.94,2026-07-14,2028-07-13,Active,24,747,False
+CUST-00316,Delta Services 316,Healthcare,South,EMP-0031,Enterprise,100950.99,2023-12-27,2026-12-26,Active,44,1146,False
+CUST-00317,Apex Industries 317,Financial Services,North,EMP-0011,Starter,145567.6,2025-03-22,2028-03-21,Active,88,1147,True
+CUST-00318,Indigo Labs 318,Logistics,Central,EMP-0043,Enterprise,75062.66,2023-11-29,2024-11-28,Active,24,795,True
+CUST-00319,Granite Group 319,Retail,Central,EMP-0007,Enterprise,8830.83,2025-08-21,2027-08-21,Active,23,61,False
+CUST-00320,Juniper Systems 320,Logistics,West,EMP-0023,Starter,46242.9,2023-12-04,2026-12-03,Active,94,1165,True
+CUST-00321,Futura Services 321,Retail,Central,EMP-0021,Enterprise,27730.74,2025-06-05,2028-06-04,Active,76,1461,True
+CUST-00322,Granite Services 322,Healthcare,Central,EMP-0022,Starter,33862.6,2026-10-19,2028-10-18,Active,50,39,False
+CUST-00323,Juniper Labs 323,Technology,East,EMP-0010,Enterprise,126785.57,2024-10-16,2027-10-16,At Risk,28,590,False
+CUST-00324,Helios Systems 324,Education,East,EMP-0069,Enterprise,77133.09,2026-09-30,2029-09-29,Active,45,341,True
+CUST-00325,Apex Industries 325,Retail,South,EMP-0040,Starter,61269.07,2024-09-16,2027-09-16,Active,30,957,True
+CUST-00326,BluePeak Labs 326,Retail,West,EMP-0074,Enterprise,136721.66,2025-06-17,2027-06-17,Active,60,478,True
+CUST-00327,Granite Networks 327,Education,South,EMP-0025,Starter,114569.9,2026-05-28,2029-05-27,Active,79,940,True
+CUST-00328,Futura Networks 328,Manufacturing,Central,EMP-0041,Growth,86343.35,2024-11-06,2025-11-06,Active,91,264,False
+CUST-00329,Juniper Industries 329,Financial Services,North,EMP-0064,Starter,41475.16,2023-11-19,2024-11-18,At Risk,70,508,False
+CUST-00330,Apex Networks 330,Manufacturing,West,EMP-0034,Starter,135764.52,2024-04-10,2026-04-10,Active,73,478,True
+CUST-00331,Juniper Systems 331,Healthcare,East,EMP-0077,Enterprise,77761.1,2023-05-05,2024-05-04,Active,63,1086,True
+CUST-00332,Cedar Group 332,Logistics,West,EMP-0079,Enterprise,101295.87,2023-07-04,2024-07-03,Active,85,1350,True
+CUST-00333,Indigo Networks 333,Technology,West,EMP-0048,Enterprise,67795.68,2026-10-22,2028-10-21,Active,39,765,False
+CUST-00334,Apex Group 334,Education,Central,EMP-0042,Growth,172059.21,2025-07-31,2028-07-30,Active,94,391,True
+CUST-00335,Juniper Networks 335,Technology,West,EMP-0023,Starter,123841.81,2023-07-18,2026-07-17,Active,80,758,True
+CUST-00336,Futura Labs 336,Education,Central,EMP-0059,Starter,30267.73,2024-01-22,2027-01-21,Churned,11,1346,False
+CUST-00337,Indigo Group 337,Technology,East,EMP-0037,Starter,135231.16,2024-07-02,2025-07-02,Active,96,41,False
+CUST-00338,Futura Networks 338,Healthcare,East,EMP-0050,Enterprise,45469.7,2023-12-22,2026-12-21,Active,52,1225,True
+CUST-00339,Apex Labs 339,Financial Services,North,EMP-0041,Enterprise,35957.74,2023-12-24,2026-12-23,Churned,30,615,True
+CUST-00340,Apex Industries 340,Healthcare,South,EMP-0008,Growth,85801.9,2026-06-11,2027-06-11,Active,91,308,True
+CUST-00341,Helios Labs 341,Manufacturing,South,EMP-0026,Growth,174655.36,2023-07-11,2026-07-10,Churned,24,1292,False
+CUST-00342,Delta Industries 342,Technology,South,EMP-0036,Enterprise,179064.41,2025-08-11,2027-08-11,Active,35,1196,True
+CUST-00343,Indigo Industries 343,Healthcare,Central,EMP-0010,Starter,67064.12,2023-08-02,2024-08-01,At Risk,62,498,True
+CUST-00344,Cedar Services 344,Retail,South,EMP-0034,Enterprise,80679.89,2023-03-13,2025-03-12,Active,53,1199,True
+CUST-00345,Indigo Services 345,Education,Central,EMP-0047,Growth,75535.65,2023-02-08,2026-02-07,Active,60,1477,False
+CUST-00346,Indigo Networks 346,Healthcare,South,EMP-0026,Growth,50656.11,2024-11-17,2025-11-17,At Risk,91,592,True
+CUST-00347,Granite Labs 347,Education,East,EMP-0038,Growth,75052.44,2024-03-21,2026-03-21,Active,66,75,False
+CUST-00348,Futura Industries 348,Technology,East,EMP-0024,Starter,95023.48,2026-06-30,2029-06-29,Active,83,1213,True
+CUST-00349,Delta Services 349,Technology,East,EMP-0004,Starter,124899.17,2024-10-31,2026-10-31,Active,78,700,True
+CUST-00350,Delta Services 350,Healthcare,South,EMP-0061,Enterprise,145366.35,2024-11-21,2027-11-21,Active,66,846,True
+CUST-00351,BluePeak Labs 351,Retail,South,EMP-0076,Growth,14864.11,2024-10-31,2026-10-31,At Risk,97,431,True
+CUST-00352,Futura Systems 352,Technology,Central,EMP-0017,Starter,138241.41,2025-11-14,2028-11-13,Churned,40,288,True
+CUST-00353,Indigo Systems 353,Retail,North,EMP-0048,Starter,112882.5,2025-08-01,2026-08-01,Active,44,234,True
+CUST-00354,Cedar Industries 354,Education,North,EMP-0068,Starter,88125.23,2025-05-18,2027-05-18,Active,72,222,True
+CUST-00355,Indigo Labs 355,Education,East,EMP-0032,Growth,10887.52,2026-04-08,2029-04-07,Active,94,121,True
+CUST-00356,Granite Labs 356,Financial Services,Central,EMP-0057,Starter,59775.56,2024-06-25,2026-06-25,At Risk,81,983,False
+CUST-00357,Delta Group 357,Retail,South,EMP-0031,Starter,15159.46,2026-06-30,2027-06-30,Active,45,729,False
+CUST-00358,Helios Group 358,Retail,Central,EMP-0046,Growth,152367.87,2024-09-03,2025-09-03,Active,56,101,True
+CUST-00359,Delta Systems 359,Logistics,Central,EMP-0027,Enterprise,39317.4,2025-12-11,2026-12-11,Active,80,677,False
+CUST-00360,Indigo Industries 360,Retail,West,EMP-0064,Enterprise,141726.82,2026-07-28,2027-07-28,Active,43,803,True
+CUST-00361,Delta Services 361,Technology,North,EMP-0035,Enterprise,33437.6,2025-04-14,2026-04-14,Active,46,499,True
+CUST-00362,Apex Group 362,Logistics,West,EMP-0002,Starter,106937.33,2024-08-28,2026-08-28,Churned,22,975,True
+CUST-00363,Indigo Systems 363,Retail,South,EMP-0011,Growth,136465.19,2026-08-27,2027-08-27,Active,80,1339,True
+CUST-00364,Apex Industries 364,Education,West,EMP-0060,Starter,86356.93,2024-11-03,2027-11-03,At Risk,34,133,True
+CUST-00365,Helios Industries 365,Retail,South,EMP-0017,Starter,163684.61,2024-04-25,2025-04-25,Churned,45,1002,False
+CUST-00366,BluePeak Labs 366,Education,West,EMP-0052,Growth,98376.97,2024-11-19,2026-11-19,Active,30,265,True
+CUST-00367,BluePeak Services 367,Manufacturing,Central,EMP-0074,Growth,160059.27,2023-06-15,2025-06-14,At Risk,44,772,True
+CUST-00368,Futura Systems 368,Technology,South,EMP-0029,Enterprise,93920.58,2023-05-17,2025-05-16,Churned,19,898,False
+CUST-00369,Delta Services 369,Retail,North,EMP-0028,Enterprise,40626.04,2025-10-07,2027-10-07,Active,22,154,True
+CUST-00370,Juniper Services 370,Technology,North,EMP-0010,Enterprise,72992.66,2023-07-22,2024-07-21,Active,22,1090,True
+CUST-00371,Indigo Group 371,Financial Services,Central,EMP-0045,Starter,139789.12,2025-06-11,2027-06-11,Active,35,535,False
+CUST-00372,Indigo Labs 372,Logistics,Central,EMP-0035,Starter,136551.6,2023-09-25,2024-09-24,At Risk,69,246,True
+CUST-00373,Juniper Networks 373,Logistics,East,EMP-0034,Enterprise,120767.2,2023-03-09,2025-03-08,Active,46,959,False
+CUST-00374,Helios Industries 374,Manufacturing,West,EMP-0047,Starter,91254.57,2025-11-14,2027-11-14,Active,59,1433,False
+CUST-00375,Helios Labs 375,Retail,East,EMP-0030,Starter,87078.08,2025-07-24,2026-07-24,Active,69,92,True
+CUST-00376,Delta Industries 376,Healthcare,North,EMP-0047,Enterprise,151191.72,2025-07-01,2027-07-01,Active,54,851,True
+CUST-00377,Indigo Systems 377,Technology,South,EMP-0068,Growth,131611.84,2024-10-20,2025-10-20,Active,77,1352,False
+CUST-00378,Delta Industries 378,Logistics,East,EMP-0059,Starter,117712.69,2023-01-15,2026-01-14,Active,82,1492,True
+CUST-00379,Cedar Labs 379,Manufacturing,East,EMP-0038,Growth,110901.68,2024-09-11,2027-09-11,Active,83,446,False
+CUST-00380,Apex Networks 380,Financial Services,North,EMP-0015,Starter,17023.89,2024-07-21,2026-07-21,Active,79,611,True
+CUST-00381,Juniper Services 381,Financial Services,East,EMP-0029,Growth,59485.69,2024-03-22,2025-03-22,Active,87,959,False
+CUST-00382,Cedar Labs 382,Healthcare,East,EMP-0049,Growth,167510.77,2025-12-07,2027-12-07,Active,90,973,True
+CUST-00383,Helios Group 383,Manufacturing,South,EMP-0012,Enterprise,106972.44,2024-10-07,2025-10-07,Active,65,994,True
+CUST-00384,Indigo Group 384,Healthcare,North,EMP-0075,Enterprise,136082.79,2024-12-26,2025-12-26,Active,58,178,False
+CUST-00385,Helios Industries 385,Financial Services,North,EMP-0061,Starter,67043.55,2025-10-23,2028-10-22,Active,47,393,True
+CUST-00386,BluePeak Services 386,Retail,West,EMP-0023,Growth,67140.94,2026-04-09,2029-04-08,At Risk,46,1392,False
+CUST-00387,Evergreen Industries 387,Technology,North,EMP-0020,Growth,53496.44,2026-07-23,2029-07-22,Active,15,1045,False
+CUST-00388,BluePeak Labs 388,Manufacturing,Central,EMP-0051,Starter,58141.0,2023-06-04,2024-06-03,Active,34,1101,True
+CUST-00389,Indigo Labs 389,Logistics,East,EMP-0011,Growth,92619.29,2026-06-22,2027-06-22,Active,74,1435,True
+CUST-00390,Evergreen Labs 390,Education,East,EMP-0051,Starter,178372.34,2025-06-12,2027-06-12,Active,97,276,False
+CUST-00391,Cedar Networks 391,Education,Central,EMP-0035,Enterprise,114601.69,2024-04-01,2026-04-01,Active,65,1418,True
+CUST-00392,Delta Networks 392,Logistics,North,EMP-0058,Growth,153252.87,2026-10-24,2027-10-24,Active,43,1072,True
+CUST-00393,Juniper Systems 393,Logistics,North,EMP-0050,Starter,142396.84,2023-12-18,2026-12-17,Active,40,489,False
+CUST-00394,BluePeak Labs 394,Manufacturing,Central,EMP-0062,Enterprise,175748.49,2025-01-22,2026-01-22,At Risk,82,944,True
+CUST-00395,Juniper Systems 395,Manufacturing,West,EMP-0069,Growth,137899.25,2023-09-13,2026-09-12,Churned,0,486,False
+CUST-00396,Evergreen Labs 396,Education,West,EMP-0019,Enterprise,101545.74,2024-10-19,2026-10-19,Active,70,1493,True
+CUST-00397,Helios Industries 397,Healthcare,East,EMP-0032,Growth,106912.38,2024-10-19,2027-10-19,Active,23,1007,True
+CUST-00398,Helios Systems 398,Financial Services,East,EMP-0023,Enterprise,14248.71,2025-05-15,2027-05-15,Active,73,67,False
+CUST-00399,Juniper Industries 399,Technology,South,EMP-0050,Enterprise,8862.08,2023-04-07,2025-04-06,Active,23,580,True
+CUST-00400,Juniper Services 400,Manufacturing,South,EMP-0069,Enterprise,48249.63,2023-09-28,2024-09-27,Active,94,215,False
+CUST-00401,Helios Labs 401,Technology,North,EMP-0020,Starter,18487.43,2023-06-21,2026-06-20,Churned,38,1297,True
+CUST-00402,Juniper Labs 402,Education,South,EMP-0027,Growth,110596.95,2024-04-16,2026-04-16,Active,86,237,False
+CUST-00403,Indigo Systems 403,Manufacturing,Central,EMP-0056,Starter,54946.05,2025-12-22,2027-12-22,Active,17,417,True
+CUST-00404,Futura Systems 404,Logistics,North,EMP-0076,Starter,76012.73,2023-10-10,2024-10-09,At Risk,79,148,True
+CUST-00405,Evergreen Systems 405,Technology,South,EMP-0008,Enterprise,53193.8,2024-02-15,2025-02-14,At Risk,64,3,False
+CUST-00406,Granite Labs 406,Logistics,East,EMP-0015,Growth,106275.15,2023-02-16,2024-02-16,Churned,45,81,True
+CUST-00407,Juniper Systems 407,Healthcare,Central,EMP-0034,Starter,69352.09,2023-10-09,2025-10-08,Active,76,149,False
+CUST-00408,Helios Networks 408,Healthcare,South,EMP-0071,Starter,16831.86,2024-03-23,2025-03-23,At Risk,57,1405,True
+CUST-00409,Cedar Industries 409,Education,East,EMP-0074,Enterprise,118181.02,2023-04-15,2025-04-14,Active,48,483,True
+CUST-00410,Indigo Networks 410,Retail,West,EMP-0048,Growth,174386.6,2025-03-27,2028-03-26,Active,73,1342,True
+CUST-00411,Helios Services 411,Financial Services,South,EMP-0068,Growth,106640.53,2023-07-28,2024-07-27,Active,15,1409,True
+CUST-00412,Futura Industries 412,Retail,West,EMP-0052,Growth,147438.57,2025-09-03,2027-09-03,Churned,7,1327,False
+CUST-00413,Helios Networks 413,Healthcare,North,EMP-0005,Starter,179200.95,2025-11-14,2027-11-14,Active,95,894,False
+CUST-00414,Futura Industries 414,Logistics,West,EMP-0018,Enterprise,43675.09,2024-10-12,2025-10-12,Active,72,1009,True
+CUST-00415,Helios Systems 415,Logistics,South,EMP-0038,Starter,114600.85,2023-06-06,2024-06-05,Active,44,1434,True
+CUST-00416,BluePeak Industries 416,Manufacturing,East,EMP-0033,Starter,103993.2,2023-03-26,2026-03-25,Active,70,1322,True
+CUST-00417,Indigo Industries 417,Healthcare,North,EMP-0045,Growth,160784.46,2026-01-02,2028-01-02,Active,25,580,True
+CUST-00418,Apex Industries 418,Financial Services,East,EMP-0057,Starter,60515.72,2024-07-02,2026-07-02,Active,70,864,True
+CUST-00419,Apex Industries 419,Manufacturing,Central,EMP-0063,Enterprise,79008.37,2023-05-27,2024-05-26,Active,35,962,True
+CUST-00420,Delta Networks 420,Retail,North,EMP-0021,Enterprise,83252.46,2024-11-05,2027-11-05,Active,59,269,True
+CUST-00421,Apex Industries 421,Technology,Central,EMP-0031,Enterprise,146027.7,2026-04-26,2028-04-25,Active,98,854,True
+CUST-00422,Granite Group 422,Financial Services,Central,EMP-0050,Starter,174242.18,2024-05-21,2026-05-21,At Risk,33,280,True
+CUST-00423,Apex Systems 423,Logistics,North,EMP-0006,Starter,146310.8,2023-04-22,2024-04-21,Active,93,435,True
+CUST-00424,BluePeak Group 424,Education,East,EMP-0031,Growth,129365.23,2025-10-27,2028-10-26,Active,57,897,False
+CUST-00425,Apex Networks 425,Financial Services,South,EMP-0071,Enterprise,65669.78,2023-01-24,2026-01-23,At Risk,70,407,True
+CUST-00426,BluePeak Labs 426,Healthcare,East,EMP-0064,Growth,174756.63,2024-05-20,2026-05-20,Active,57,540,True
+CUST-00427,Helios Networks 427,Financial Services,North,EMP-0004,Growth,23452.58,2023-07-06,2026-07-05,Active,87,926,False
+CUST-00428,Futura Systems 428,Technology,East,EMP-0056,Starter,31050.44,2024-01-16,2027-01-15,Active,39,1039,False
+CUST-00429,Helios Group 429,Financial Services,North,EMP-0005,Starter,14381.01,2025-03-28,2028-03-27,At Risk,50,1111,True
+CUST-00430,Granite Labs 430,Logistics,Central,EMP-0025,Enterprise,68253.61,2023-03-30,2025-03-29,Active,40,67,False
+CUST-00431,Evergreen Industries 431,Retail,South,EMP-0038,Enterprise,73425.77,2026-01-20,2029-01-19,At Risk,40,1288,True
+CUST-00432,Helios Systems 432,Retail,West,EMP-0014,Starter,73365.65,2025-02-21,2028-02-21,Active,73,885,True
+CUST-00433,Helios Networks 433,Technology,Central,EMP-0039,Growth,161733.05,2025-06-05,2027-06-05,Churned,27,826,True
+CUST-00434,Delta Industries 434,Healthcare,Central,EMP-0034,Starter,77290.24,2025-01-15,2026-01-15,Churned,2,387,True
+CUST-00435,Juniper Industries 435,Financial Services,South,EMP-0014,Enterprise,162811.34,2023-02-27,2025-02-26,Active,90,967,True
+CUST-00436,Indigo Group 436,Manufacturing,East,EMP-0052,Growth,43043.16,2026-04-20,2028-04-19,At Risk,84,938,False
+CUST-00437,Granite Group 437,Education,East,EMP-0055,Starter,158623.52,2026-06-30,2027-06-30,Active,96,1136,True
+CUST-00438,Granite Services 438,Education,East,EMP-0028,Enterprise,69617.55,2024-06-24,2025-06-24,Active,77,309,True
+CUST-00439,Delta Systems 439,Retail,North,EMP-0045,Starter,33549.28,2023-09-28,2026-09-27,Active,15,696,False
+CUST-00440,Apex Group 440,Retail,North,EMP-0041,Enterprise,18780.48,2026-02-11,2028-02-11,Active,53,5,True
+CUST-00441,Evergreen Labs 441,Financial Services,East,EMP-0076,Starter,22441.56,2023-02-19,2025-02-18,At Risk,53,735,True
+CUST-00442,BluePeak Labs 442,Financial Services,South,EMP-0002,Starter,146054.99,2025-09-15,2027-09-15,At Risk,21,1456,True
+CUST-00443,Granite Systems 443,Technology,East,EMP-0045,Starter,55545.33,2023-09-27,2026-09-26,Active,78,328,False
+CUST-00444,Cedar Systems 444,Education,West,EMP-0061,Growth,123095.63,2026-02-05,2028-02-05,Active,42,1411,True
+CUST-00445,Cedar Networks 445,Technology,West,EMP-0028,Starter,27203.81,2023-07-16,2025-07-15,At Risk,80,238,True
+CUST-00446,Juniper Networks 446,Retail,South,EMP-0032,Starter,75590.76,2025-02-18,2028-02-18,Active,84,482,False
+CUST-00447,Juniper Industries 447,Education,East,EMP-0069,Growth,147686.15,2024-12-23,2026-12-23,Active,24,345,True
+CUST-00448,Evergreen Systems 448,Technology,South,EMP-0015,Starter,143226.79,2025-06-30,2027-06-30,Active,76,595,True
+CUST-00449,Futura Systems 449,Manufacturing,North,EMP-0076,Starter,163569.48,2023-07-22,2026-07-21,Active,62,333,True
+CUST-00450,Indigo Labs 450,Healthcare,North,EMP-0021,Starter,102025.17,2023-11-09,2024-11-08,At Risk,92,1483,True
+CUST-00451,Futura Group 451,Technology,East,EMP-0002,Enterprise,49090.17,2026-07-15,2027-07-15,Active,32,375,True
+CUST-00452,BluePeak Services 452,Manufacturing,North,EMP-0030,Enterprise,11061.86,2026-10-28,2027-10-28,Active,83,1442,True
+CUST-00453,Apex Networks 453,Financial Services,North,EMP-0079,Enterprise,75373.11,2026-01-31,2028-01-31,At Risk,22,659,True
+CUST-00454,Evergreen Services 454,Healthcare,South,EMP-0065,Growth,131147.11,2025-11-27,2027-11-27,Active,62,1077,True
+CUST-00455,Cedar Group 455,Financial Services,North,EMP-0063,Growth,10584.8,2023-04-04,2025-04-03,Active,25,102,True
+CUST-00456,Juniper Networks 456,Manufacturing,North,EMP-0022,Growth,176439.61,2026-09-12,2027-09-12,At Risk,17,956,True
+CUST-00457,Granite Group 457,Technology,West,EMP-0049,Growth,25699.78,2025-04-19,2028-04-18,Active,83,557,False
+CUST-00458,Granite Systems 458,Manufacturing,South,EMP-0039,Enterprise,165944.49,2023-12-26,2026-12-25,Churned,38,535,True
+CUST-00459,Evergreen Systems 459,Technology,Central,EMP-0001,Growth,172083.8,2023-05-09,2025-05-08,Active,93,448,True
+CUST-00460,Granite Group 460,Financial Services,Central,EMP-0046,Starter,110838.5,2025-07-13,2028-07-12,At Risk,41,1012,False
+CUST-00461,Cedar Labs 461,Education,South,EMP-0024,Enterprise,146594.09,2024-05-17,2026-05-17,At Risk,47,492,True
+CUST-00462,Helios Group 462,Retail,West,EMP-0074,Growth,29163.43,2026-02-10,2029-02-09,Active,20,133,True
+CUST-00463,BluePeak Industries 463,Manufacturing,South,EMP-0001,Enterprise,75930.01,2024-10-22,2026-10-22,At Risk,37,98,True
+CUST-00464,Apex Labs 464,Logistics,West,EMP-0062,Growth,84929.69,2025-02-12,2027-02-12,Active,18,934,True
+CUST-00465,Evergreen Systems 465,Education,North,EMP-0015,Enterprise,46297.73,2025-03-31,2026-03-31,Active,44,1039,True
+CUST-00466,Indigo Networks 466,Retail,West,EMP-0036,Enterprise,32244.42,2026-09-18,2029-09-17,Active,56,819,True
+CUST-00467,Helios Networks 467,Financial Services,East,EMP-0005,Growth,67921.5,2023-01-15,2026-01-14,Churned,7,107,True
+CUST-00468,Evergreen Group 468,Manufacturing,South,EMP-0052,Starter,164616.73,2026-05-29,2027-05-29,Active,69,272,True
+CUST-00469,Cedar Group 469,Technology,Central,EMP-0045,Enterprise,79165.0,2023-03-22,2024-03-21,Active,58,1350,True
+CUST-00470,Juniper Networks 470,Financial Services,West,EMP-0058,Enterprise,130090.28,2025-03-01,2026-03-01,Active,79,1474,True
+CUST-00471,Futura Networks 471,Education,Central,EMP-0005,Starter,50402.75,2025-08-22,2027-08-22,Active,93,455,True
+CUST-00472,Evergreen Labs 472,Technology,Central,EMP-0042,Growth,93928.78,2024-02-23,2025-02-22,Active,75,89,True
+CUST-00473,Indigo Labs 473,Healthcare,West,EMP-0004,Starter,140821.39,2026-09-29,2028-09-28,Active,39,560,True
+CUST-00474,Apex Labs 474,Manufacturing,North,EMP-0014,Growth,63014.81,2025-07-06,2026-07-06,Active,29,252,False
+CUST-00475,Apex Systems 475,Technology,East,EMP-0028,Enterprise,21461.42,2024-09-24,2025-09-24,Active,20,1335,True
+CUST-00476,BluePeak Group 476,Technology,North,EMP-0007,Enterprise,27574.54,2024-08-28,2025-08-28,At Risk,64,95,True
+CUST-00477,Cedar Group 477,Financial Services,North,EMP-0023,Growth,51988.38,2024-08-31,2026-08-31,Active,55,752,True
+CUST-00478,Evergreen Group 478,Healthcare,Central,EMP-0048,Starter,45870.14,2026-07-25,2027-07-25,Active,28,508,True
+CUST-00479,Delta Systems 479,Logistics,Central,EMP-0046,Enterprise,67458.04,2025-05-30,2028-05-29,Active,85,812,True
+CUST-00480,Apex Systems 480,Manufacturing,North,EMP-0053,Enterprise,142183.36,2023-03-24,2026-03-23,Active,53,1285,True
+CUST-00481,BluePeak Industries 481,Education,East,EMP-0080,Growth,74861.2,2025-04-21,2028-04-20,Active,78,1044,True
+CUST-00482,Indigo Networks 482,Retail,Central,EMP-0078,Enterprise,159693.19,2025-09-24,2027-09-24,Active,51,1078,True
+CUST-00483,Evergreen Industries 483,Education,South,EMP-0070,Enterprise,134810.97,2024-01-10,2025-01-09,At Risk,88,1076,False
+CUST-00484,Delta Services 484,Manufacturing,North,EMP-0045,Growth,74320.56,2023-07-15,2024-07-14,Active,98,543,False
+CUST-00485,Delta Industries 485,Retail,West,EMP-0071,Enterprise,148399.42,2024-03-16,2025-03-16,Active,75,1159,False
+CUST-00486,Delta Labs 486,Manufacturing,East,EMP-0037,Starter,173787.87,2025-09-03,2028-09-02,Active,19,51,True
+CUST-00487,Granite Group 487,Financial Services,Central,EMP-0039,Starter,149211.98,2024-08-29,2025-08-29,Active,32,38,True
+CUST-00488,Granite Services 488,Manufacturing,South,EMP-0014,Enterprise,123633.76,2025-03-20,2028-03-19,Churned,35,414,True
+CUST-00489,Evergreen Systems 489,Financial Services,South,EMP-0072,Starter,28142.08,2026-09-26,2028-09-25,At Risk,83,556,True
+CUST-00490,BluePeak Services 490,Healthcare,East,EMP-0080,Starter,169537.75,2025-03-09,2026-03-09,Active,87,566,True
+CUST-00491,Helios Group 491,Technology,South,EMP-0005,Starter,23144.24,2024-04-25,2026-04-25,Active,66,1374,False
+CUST-00492,Indigo Industries 492,Education,North,EMP-0048,Starter,13858.33,2026-03-13,2027-03-13,At Risk,59,1027,True
+CUST-00493,Delta Labs 493,Manufacturing,West,EMP-0050,Enterprise,167798.8,2024-07-20,2026-07-20,At Risk,77,1175,False
+CUST-00494,BluePeak Services 494,Retail,West,EMP-0021,Enterprise,144179.27,2024-07-14,2026-07-14,At Risk,79,1297,True
+CUST-00495,Apex Networks 495,Technology,West,EMP-0014,Growth,128406.14,2026-09-04,2028-09-03,Active,33,590,True
+CUST-00496,Futura Group 496,Education,Central,EMP-0006,Enterprise,132457.62,2025-04-30,2026-04-30,Active,46,1332,True
+CUST-00497,Granite Group 497,Logistics,Central,EMP-0016,Growth,52920.99,2025-11-17,2026-11-17,Active,46,321,True
+CUST-00498,Evergreen Networks 498,Technology,Central,EMP-0070,Enterprise,174112.97,2025-10-09,2028-10-08,Churned,18,276,True
+CUST-00499,Juniper Systems 499,Technology,East,EMP-0055,Growth,27396.67,2026-09-06,2027-09-06,Active,75,1172,False
+CUST-00500,Futura Labs 500,Financial Services,West,EMP-0072,Enterprise,49665.52,2025-04-09,2027-04-09,Active,87,1170,True
